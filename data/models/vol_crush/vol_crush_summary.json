@@ -1,32 +1,32 @@
 {
-  "last_trained": "2026-11-22 11:50:24",
+  "last_trained": "2026-11-29 12:23:45",
   "horizons": {
     "3": {
-      "cv_accuracy": 0.6120582120582121,
-      "val_accuracy": 0.6244239631336406,
-      "crush_pct": 41.04606858330447,
-      "n_samples": 2887,
+      "cv_accuracy": 0.6124740124740125,
+      "val_accuracy": 0.6129032258064516,
+      "crush_pct": 41.12763749567624,
+      "n_samples": 2891,
       "model_path": "/home/runner/work/JUDAH-Nifty-Oracle/JUDAH-Nifty-Oracle/data/models/vol_crush/xgb_vol_crush_3d.pkl"
     },
     "5": {
-      "cv_accuracy": 0.649064449064449,
-      "val_accuracy": 0.6981566820276498,
-      "crush_pct": 34.46484239695186,
-      "n_samples": 2887,
+      "cv_accuracy": 0.654054054054054,
+      "val_accuracy": 0.7050691244239631,
+      "crush_pct": 34.417156693185746,
+      "n_samples": 2891,
       "model_path": "/home/runner/work/JUDAH-Nifty-Oracle/JUDAH-Nifty-Oracle/data/models/vol_crush/xgb_vol_crush_5d.pkl"
     },
     "7": {
-      "cv_accuracy": 0.6885654885654885,
-      "val_accuracy": 0.7004608294930875,
-      "crush_pct": 31.001039140976793,
-      "n_samples": 2887,
+      "cv_accuracy": 0.6864864864864866,
+      "val_accuracy": 0.7073732718894009,
+      "crush_pct": 30.95814597025251,
+      "n_samples": 2891,
       "model_path": "/home/runner/work/JUDAH-Nifty-Oracle/JUDAH-Nifty-Oracle/data/models/vol_crush/xgb_vol_crush_7d.pkl"
     },
     "14": {
-      "cv_accuracy": 0.7721413721413721,
-      "val_accuracy": 0.7557603686635944,
-      "crush_pct": 22.757187391756148,
-      "n_samples": 2887,
+      "cv_accuracy": 0.772972972972973,
+      "val_accuracy": 0.7626728110599078,
+      "crush_pct": 22.725700449671393,
+      "n_samples": 2891,
       "model_path": "/home/runner/work/JUDAH-Nifty-Oracle/JUDAH-Nifty-Oracle/data/models/vol_crush/xgb_vol_crush_14d.pkl"
     }
   }
