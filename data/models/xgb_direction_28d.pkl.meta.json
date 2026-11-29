@@ -1,5 +1,5 @@
 {
-  "train_end_date": "2026-11-20",
+  "train_end_date": "2026-11-27",
   "features": [
     "rsi",
     "z20",
@@ -186,8 +186,8 @@
     "intraday_trend"
   ],
   "feature_hash": "fcbb0e476508b1b29ae1a2161f021d920c8eafc2ad4012cfc779930d77539774",
-  "pos_rate": 0.5580187045375823,
-  "scale_pos_weight": 0.792054624456859,
+  "pos_rate": 0.5586302317537184,
+  "scale_pos_weight": 0.790092879256966,
   "params": {
     "n_estimators": 100,
     "max_depth": 7,
@@ -197,17 +197,17 @@
     "reg_alpha": 0,
     "reg_lambda": 1.0
   },
-  "cv_avg_logloss": 0.7611734569072723,
+  "cv_avg_logloss": 0.7647740095853806,
   "cv_avg_accuracy": 0.9942528735632183,
   "holdout": {
     "n": 124,
     "accuracy": 0.9919354838709677,
-    "logloss": 0.12206755578517914,
+    "logloss": 0.10673661530017853,
     "auc": 1.0,
     "precision_recall": [
       1.0,
-      0.9846153846153847
+      0.9848484848484849
     ]
   },
-  "created_at": "2026-11-22T06:54:54.801388Z"
+  "created_at": "2026-11-29T06:51:16.509421Z"
 }
