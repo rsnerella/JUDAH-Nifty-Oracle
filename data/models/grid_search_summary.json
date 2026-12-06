@@ -9,14 +9,14 @@
             "reg_alpha": 0,
             "reg_lambda": 1.0
         },
-        "avg_robust_logloss": 0.5988926738500595,
-        "final_accuracy": 1.0,
-        "final_logloss": 0.25965428352355957,
-        "final_auc": 1.0,
+        "avg_robust_logloss": 0.5956715196371078,
+        "final_accuracy": 0.9942528735632183,
+        "final_logloss": 0.26276683807373047,
+        "final_auc": 0.9999112373513226,
         "holdout": {
             "n": 124,
             "accuracy": 1.0,
-            "logloss": 0.24213354289531708,
+            "logloss": 0.24136650562286377,
             "auc": 1.0,
             "precision_recall": [
                 1.0,
@@ -31,20 +31,20 @@
             "learning_rate": 0.03,
             "subsample": 0.8,
             "colsample_bytree": 0.7,
-            "reg_alpha": 0,
+            "reg_alpha": 0.5,
             "reg_lambda": 1.0
         },
-        "avg_robust_logloss": 0.6656575500965118,
+        "avg_robust_logloss": 0.6671914160251617,
         "final_accuracy": 0.9942528735632183,
-        "final_logloss": 0.27318814396858215,
-        "final_auc": 0.9997505967862614,
+        "final_logloss": 0.2778438329696655,
+        "final_auc": 0.9995724516335911,
         "holdout": {
             "n": 124,
-            "accuracy": 0.967741935483871,
-            "logloss": 0.23654554784297943,
-            "auc": 0.9993464052287582,
+            "accuracy": 0.9838709677419355,
+            "logloss": 0.2328830361366272,
+            "auc": 0.9996732026143791,
             "precision_recall": [
-                0.8947368421052632,
+                0.9444444444444444,
                 1.0
             ]
         }
@@ -59,17 +59,17 @@
             "reg_alpha": 0.5,
             "reg_lambda": 3.0
         },
-        "avg_robust_logloss": 0.6705640256404877,
-        "final_accuracy": 0.9971264367816092,
-        "final_logloss": 0.19383002817630768,
+        "avg_robust_logloss": 0.670563593506813,
+        "final_accuracy": 1.0,
+        "final_logloss": 0.1928638368844986,
         "final_auc": 1.0,
         "holdout": {
             "n": 124,
-            "accuracy": 0.9758064516129032,
-            "logloss": 0.19354020059108734,
-            "auc": 0.9961309523809524,
+            "accuracy": 0.9838709677419355,
+            "logloss": 0.17930848896503448,
+            "auc": 1.0,
             "precision_recall": [
-                0.9302325581395349,
+                0.9512195121951219,
                 1.0
             ]
         }
@@ -84,17 +84,17 @@
             "reg_alpha": 0,
             "reg_lambda": 3.0
         },
-        "avg_robust_logloss": 0.6924055963754654,
-        "final_accuracy": 0.8706896551724138,
-        "final_logloss": 0.4431398808956146,
-        "final_auc": 0.9492562259735918,
+        "avg_robust_logloss": 0.6924728900194168,
+        "final_accuracy": 0.8649425287356322,
+        "final_logloss": 0.43977177143096924,
+        "final_auc": 0.9509944843723884,
         "holdout": {
             "n": 124,
-            "accuracy": 0.9596774193548387,
-            "logloss": 0.3408043682575226,
-            "auc": 0.9968774395003903,
+            "accuracy": 0.9758064516129032,
+            "logloss": 0.3230229914188385,
+            "auc": 0.9984387197501952,
             "precision_recall": [
-                0.9516129032258065,
+                0.9833333333333333,
                 0.9672131147540983
             ]
         }
@@ -109,14 +109,14 @@
             "reg_alpha": 0,
             "reg_lambda": 1.0
         },
-        "avg_robust_logloss": 0.7647740095853806,
+        "avg_robust_logloss": 0.7643723040819168,
         "final_accuracy": 0.9942528735632183,
-        "final_logloss": 0.12969845533370972,
-        "final_auc": 0.9998998397435898,
+        "final_logloss": 0.1341319978237152,
+        "final_auc": 0.999866452991453,
         "holdout": {
             "n": 124,
             "accuracy": 0.9919354838709677,
-            "logloss": 0.10673661530017853,
+            "logloss": 0.1158699169754982,
             "auc": 1.0,
             "precision_recall": [
                 1.0,
