@@ -1,8 +1,8 @@
 {
-  "last_trained": "2026-11-29 12:25:32",
+  "last_trained": "2026-12-06 12:26:15",
   "metrics": {
-    "cv_accuracy": 0.8993762993762994,
-    "rev_freq": 8.716707021791766,
-    "n_samples": 2891
+    "cv_accuracy": 0.8979253112033195,
+    "rev_freq": 8.701657458563536,
+    "n_samples": 2896
   }
 }
