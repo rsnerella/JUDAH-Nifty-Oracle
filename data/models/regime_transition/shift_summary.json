@@ -1,20 +1,20 @@
 {
-  "last_trained": "2026-12-06 12:25:32",
+  "last_trained": "2026-12-13 18:15:51",
   "horizons": {
     "3": {
-      "cv_accuracy": 0.6082987551867219,
-      "shift_freq": 33.08011049723757,
-      "n_samples": 2896
+      "cv_accuracy": 0.5946169772256729,
+      "shift_freq": 33.02309548431575,
+      "n_samples": 2901
     },
     "5": {
-      "cv_accuracy": 0.5705394190871369,
-      "shift_freq": 42.05801104972376,
-      "n_samples": 2896
+      "cv_accuracy": 0.556935817805383,
+      "shift_freq": 42.054463977938646,
+      "n_samples": 2901
     },
     "7": {
-      "cv_accuracy": 0.5257261410788381,
-      "shift_freq": 48.10082872928177,
-      "n_samples": 2896
+      "cv_accuracy": 0.5109730848861284,
+      "shift_freq": 48.12133746983799,
+      "n_samples": 2901
     }
   }
 }
