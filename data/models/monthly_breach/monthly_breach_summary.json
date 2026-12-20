@@ -1,17 +1,17 @@
 {
-  "last_trained": "2026-12-13 18:15:44",
+  "last_trained": "2026-12-20 09:41:33",
   "threshold_pct": 4.0,
   "horizons": {
     "28": {
       "PUT": {
-        "cv_accuracy": 0.5652173913043479,
-        "safe_pct": 66.42537056187521,
-        "n_samples": 2901
+        "cv_accuracy": 0.5797520661157025,
+        "safe_pct": 66.48313833448039,
+        "n_samples": 2906
       },
       "CALL": {
-        "cv_accuracy": 0.5627329192546584,
-        "safe_pct": 56.77352637021716,
-        "n_samples": 2901
+        "cv_accuracy": 0.543801652892562,
+        "safe_pct": 56.67584308327598,
+        "n_samples": 2906
       }
     }
   }

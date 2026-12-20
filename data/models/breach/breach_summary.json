@@ -1,5 +1,5 @@
 {
-  "last_trained": "2026-12-20 07:22:19",
+  "last_trained": "2026-12-20 09:43:06",
   "threshold_pct": 2.5,
   "threshold_desc": "\u00b12.5% (~600 pts at Nifty 24000)",
   "horizons": {
@@ -80,7 +80,7 @@
         "cv_accuracy": 0.5376033057851239,
         "cv_logloss": 0.6839544534683227,
         "val_accuracy": 0.6674311926605505,
-        "val_logloss": 0.5861009666647754,
+        "val_logloss": 0.5861009666647753,
         "safe_pct": 52.959394356503786,
         "breach_pct": 47.040605643496214,
         "n_samples": 2906,
